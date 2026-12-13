@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HN X-Ray — Live Top 100 Threads &amp; Domain Experts</title>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('hnxray-theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      if (theme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brand-home" title="Back to Live HN X-Ray">
+        <span class="logo">HN</span>
+        <div>
+          <div class="brand-title">HN X-Ray</div>
+          <div class="subtitle" id="health-line">Loading expert index…</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <nav class="tabs" role="tablist">
+          <button class="tab active" data-tab="hn">Live HN X-Ray</button>
+          <button class="tab" data-tab="practitioners">Experts</button>
+          <button class="tab" data-tab="about">About</button>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark/light theme" title="Switch dark / light mode">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: LIVE HN X-RAY (TOP 100+ & THREAD X-RAY) -->
+    <section id="tab-hn" class="tab-panel active">
+      <!-- Frontpage List View -->
+      <div id="hn-list-view">
+        <div class="xray-toolbar">
+          <div class="feed-group">
+            <select id="hn-feed-select" aria-label="HN Feed">
+              <option value="topstories:100">Top 100 Stories</option>
+              <option value="topstories:200">Top 200 Stories</option>
+              <option value="beststories:100">Best 100 Stories</option>
+              <option value="newstories:100">New 100 Stories</option>
+              <option value="showstories:100">Show HN</option>
+              <option value="askstories:100">Ask HN</option>
+            </select>
+            <input id="hn-story-filter" type="search" placeholder="Filter loaded stories by title, domain, or author…" />
+          </div>
+          <form id="hn-jump-form" class="jump-group">
+            <input id="hn-jump-input" type="text" placeholder="Paste any HN URL or item ID to X-Ray…" />
+            <button type="submit" class="btn-primary">X-Ray →</button>
+            <button type="button" id="btn-hn-reload" class="btn-secondary" title="Refresh stories">↻</button>
+          </form>
+        </div>
+
+        <div class="list-subbar">
+          <span id="hn-list-status" class="meta-text">Fetching Top 100 live Hacker News stories…</span>
+          <label class="filter-toggle">
+            <input type="checkbox" id="hn-only-annotated" />
+            <span>Only stories with profiled author / voices</span>
+          </label>
+        </div>
+
+        <div id="hn-convergence" class="convergence-wrap hidden"></div>
+
+        <div id="hn-story-list" class="story-list"></div>
+      </div>
+
+      <!-- Thread X-Ray View -->
+      <div id="hn-thread-view" class="hidden">
+        <div class="thread-nav">
+          <button id="btn-thread-back" class="btn-secondary">← Back to Top Stories</button>
+          <div class="thread-nav-actions">
+            <button id="btn-copy-xray-link" class="btn-secondary">Copy X-Ray Link</button>
+            <button id="btn-thread-refresh" class="btn-secondary">↻ Refresh Thread</button>
+          </div>
+        </div>
+        <div id="hn-thread-content"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PRACTITIONERS DIRECTORY -->
+    <section id="tab-practitioners" class="tab-panel">
+      <div class="controls-bar">
+        <input id="search-input" type="search" placeholder="Search handle, specialty, or topic (e.g. rust, postgres, compilers, raphlinus)…" />
+        <select id="domain-filter">
+          <option value="">All Domains</option>
+        </select>
+        <select id="seniority-filter">
+          <option value="">Any Role Level</option>
+          <option value="FOUNDER_EXEC">Founder / Exec</option>
+          <option value="STAFF_PRINCIPAL">Staff / Principal</option>
+          <option value="RESEARCHER">Researcher</option>
+          <option value="IC">Engineer / IC</option>
+        </select>
+        <select id="sort-select">
+          <option value="depth">Sort: Domain Depth (1–10)</option>
+          <option value="citations">Sort: Verified Citations</option>
+          <option value="authority">Sort: Peak Topic Authority</option>
+          <option value="years">Sort: Years on HN</option>
+        </select>
+      </div>
+      <div id="stats-bar" class="meta-text" style="margin-bottom:14px">Loading experts…</div>
+      <div id="practitioner-grid" class="grid"></div>
+      <div class="pagination">
+        <button id="load-more-btn" class="btn-secondary hidden">Load More Experts</button>
+      </div>
+    </section>
+
+    <!-- TAB 3: ABOUT -->
+    <section id="tab-about" class="tab-panel">
+      <div class="about-card">
+        <h2>About HN X-Ray</h2>
+        <p>
+          Large Hacker News threads mix firsthand domain experts—kernel authors, storage-engine designers,
+          embedded engineers, security researchers, clinicians—with drive-by commentary. <strong>HN X-Ray</strong>
+          annotates live HN discussions with citation-audited domain context so readers can spot firsthand
+          expert signal at a glance.
+        </p>
+
+        <h3>Methodology</h3>
+        <ul>
+          <li><strong>Domain Depth (1.0–10.0)</strong>: Top-weighted firsthand authority across a user's demonstrated technical topics, backed by direct comment citations (<code>#item_id</code>).</li>
+          <li><strong>Verified Citations</strong>: Count of audited historical HN comments supporting the technical topics and stances on a card.</li>
+          <li><strong>Best Followed For</strong>: A one-line summary of the concrete domain perspective an expert brings to discussions.</li>
+          <li><strong>Client-side live feeds</strong>: Live stories and threads query the official Hacker News Firebase and Algolia APIs directly from your browser.</li>
+        </ul>
+
+        <h3>Scope</h3>
+        <p class="meta-text" style="font-size:13.5px;line-height:1.6">
+          Cards show the HN handle, the person's own official <code>about</code> text, and an automated summary of
+          their public comments. A summary can mention a workplace, a place, or an opinion when the comments did, and it
+          can be wrong. The about text is shown as they published it, including any contact details they chose to post.
+          Read the linked <code>#item_id</code> comment before treating a line as fact.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRACTITIONER DOSSIER DRAWER -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="dossier-drawer" class="drawer hidden" aria-hidden="true">
+    <div class="drawer-header">
+      <div id="drawer-title">Expert Profile</div>
+      <button id="drawer-close" class="btn-close" aria-label="Close">&times;</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
