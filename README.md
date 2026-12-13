@@ -15,11 +15,3 @@ Summaries are automated and can be wrong. A line can mention a workplace, a plac
 `data/index.json` is the search index. `data/profiles/<username>.json` is one card.
 
 This repository is only the public snapshot. The profiler that builds the cards is not here.
-
-## Local preview
-
-```bash
-python3 -m http.server 8080
-```
-
-Open http://127.0.0.1:8080/
