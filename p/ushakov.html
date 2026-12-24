@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ushakov — HN X-Ray</title>
+  <meta name="description" content="Firsthand E2B/Firecracker sandbox-ops detail and VM-vs-lighter-isolator tradeoffs for untrusted AI-agent workloads.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/ushakov.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/ushakov.html", "name": "ushakov — HN X-Ray", "description": "Firsthand E2B/Firecracker sandbox-ops detail and VM-vs-lighter-isolator tradeoffs for untrusted AI-agent workloads.", "mainEntity": {"@type": "Person", "name": "ushakov", "url": "https://news.ycombinator.com/user?id=ushakov", "description": "Firsthand E2B/Firecracker sandbox-ops detail and VM-vs-lighter-isolator tradeoffs for untrusted AI-agent workloads.", "knowsAbout": ["systems", "ai-ml", "security", "devops-infra", "open-source"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>ushakov</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=ushakov">Hacker News profile</a>
+      · <a href="../#u=ushakov">Open in the directory</a>
+    </p>
+    <p>AI-sandbox infra engineer and OSS builder (E2B / Firecracker)</p>
+    <p>systems, ai-ml, security, devops-infra, open-source</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand E2B/Firecracker sandbox-ops detail and VM-vs-lighter-isolator tradeoffs for untrusted AI-agent workloads.</p>
+    <h2>Topics</h2><ul><li><strong>Firecracker / microVM isolation for untrusted AI-agent workloads</strong> <a href="https://news.ycombinator.com/item?id=42121698">#42121698</a> <a href="https://news.ycombinator.com/item?id=42122044">#42122044</a> <a href="https://news.ycombinator.com/item?id=46920338">#46920338</a> <a href="https://news.ycombinator.com/item?id=46920355">#46920355</a></li><li><strong>E2B production infra (GCP/AWS/Azure, Nomad, KVM, Colima)</strong> <a href="https://news.ycombinator.com/item?id=42122044">#42122044</a> <a href="https://news.ycombinator.com/item?id=47003898">#47003898</a> <a href="https://news.ycombinator.com/item?id=49608353">#49608353</a> <a href="https://news.ycombinator.com/item?id=49610561">#49610561</a></li><li><strong>Cross-platform microVMs (libkrun, Apple Virtualization.Framework, Matchlock)</strong> <a href="https://news.ycombinator.com/item?id=46933574">#46933574</a> <a href="https://news.ycombinator.com/item?id=46934023">#46934023</a> <a href="https://news.ycombinator.com/item?id=49610635">#49610635</a></li><li><strong>LLM tooling / structured web scraping (llm-scraper)</strong> <a href="https://news.ycombinator.com/item?id=42643334">#42643334</a></li><li><strong>Python HTTP clients (httpx → pyqwest / Hyper, HTTP/2 trailers, Connect)</strong> <a href="https://news.ycombinator.com/item?id=49480733">#49480733</a> <a href="https://news.ycombinator.com/item?id=49489712">#49489712</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>VMs vs language-level sandboxes for untrusted/AI-generated code</strong>: No way around VMs for secure untrusted workloads; lighter isolators (e.g. Monty) have too many tradeoffs for general real workloads, though they may suffice for app-specific function-call isolation if wrapped in an outer VM. <a href="https://news.ycombinator.com/item?id=46920338">#46920338</a> <a href="https://news.ycombinator.com/item?id=46920355">#46920355</a> <a href="https://news.ycombinator.com/item?id=46920399">#46920399</a> <a href="https://news.ycombinator.com/item?id=46920495">#46920495</a></li><li><strong>Tenant isolation / agent sandbox design</strong>: Layered defense: constrain what generated code can do, then wrap in a secure VM; anything the agent must not access should live outside the sandbox so a model breakout cannot reach other tenants. <a href="https://news.ycombinator.com/item?id=46920355">#46920355</a> <a href="https://news.ycombinator.com/item?id=46920399">#46920399</a> <a href="https://news.ycombinator.com/item?id=46920495">#46920495</a></li><li><strong>Firecracker as a general runtime</strong>: Uses Firecracker in production at E2B but argues it may be a poor runtime when you need devices it famously omits (no PCI out of the box). <a href="https://news.ycombinator.com/item?id=47003898">#47003898</a> <a href="https://news.ycombinator.com/item?id=49610635">#49610635</a></li><li><strong>Open-source AI sandbox infra</strong>: E2B infra is Apache 2.0, multi-cloud, and runnable locally on KVM Linux (Mac via Colima); openness is part of the product pitch. <a href="https://news.ycombinator.com/item?id=42122044">#42122044</a> <a href="https://news.ycombinator.com/item?id=49610561">#49610561</a></li><li><strong>HN comment ranking / pinned AI comments</strong>: Questions why one poster is always pinned on AI threads; suspects ranking uses hidden factors besides (already-hidden) upvote counts, creating a self-reinforcing spotlight. <a href="https://news.ycombinator.com/item?id=47091408">#47091408</a> <a href="https://news.ycombinator.com/item?id=47091552">#47091552</a> <a href="https://news.ycombinator.com/item?id=47091663">#47091663</a> <a href="https://news.ycombinator.com/item?id=47093318">#47093318</a></li></ul>
+  </main>
+</body>
+</html>

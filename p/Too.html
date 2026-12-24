@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Too — HN X-Ray</title>
+  <meta name="description" content="Pragmatic, firsthand takes on React vs SSR, error-handling design, logging/secrets architecture, and why operational constraints beat clever abstractions.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/Too.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/Too.html", "name": "Too — HN X-Ray", "description": "Pragmatic, firsthand takes on React vs SSR, error-handling design, logging/secrets architecture, and why operational constraints beat clever abstractions.", "mainEntity": {"@type": "Person", "name": "Too", "url": "https://news.ycombinator.com/user?id=Too", "description": "Pragmatic, firsthand takes on React vs SSR, error-handling design, logging/secrets architecture, and why operational constraints beat clever abstractions.", "knowsAbout": ["web-frontend", "devops-infra", "programming-languages", "security", "backend-distributed"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>Too</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=Too">Hacker News profile</a>
+      · <a href="../#u=Too">Open in the directory</a>
+    </p>
+    <p>Pragmatic senior full-stack engineer: React + cloud/k8s operator who optimizes for DX, maintainability, and operational reality</p>
+    <p>web-frontend, devops-infra, programming-languages, security, backend-distributed</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Pragmatic, firsthand takes on React vs SSR, error-handling design, logging/secrets architecture, and why operational constraints beat clever abstractions.</p>
+    <h2>Topics</h2><ul><li><strong>React, SSR, and component-driven web architecture</strong> <a href="https://news.ycombinator.com/item?id=42286956">#42286956</a> <a href="https://news.ycombinator.com/item?id=49951380">#49951380</a></li><li><strong>Application logging, metrics, and sidecar vs in-process shippers</strong> <a href="https://news.ycombinator.com/item?id=42608506">#42608506</a> <a href="https://news.ycombinator.com/item?id=42557187">#42557187</a> <a href="https://news.ycombinator.com/item?id=42664134">#42664134</a></li><li><strong>Language error models (Result/checked exceptions vs panics)</strong> <a href="https://news.ycombinator.com/item?id=42249711">#42249711</a> <a href="https://news.ycombinator.com/item?id=42249963">#42249963</a> <a href="https://news.ycombinator.com/item?id=42982306">#42982306</a> <a href="https://news.ycombinator.com/item?id=42982355">#42982355</a></li><li><strong>Cloud/Kubernetes operations (Azure networking, secrets, Terraform)</strong> <a href="https://news.ycombinator.com/item?id=43217188">#43217188</a> <a href="https://news.ycombinator.com/item?id=42600213">#42600213</a> <a href="https://news.ycombinator.com/item?id=47099369">#47099369</a> <a href="https://news.ycombinator.com/item?id=42557711">#42557711</a></li><li><strong>Code review, test design, and security-bug discovery limits</strong> <a href="https://news.ycombinator.com/item?id=42583766">#42583766</a> <a href="https://news.ycombinator.com/item?id=42585526">#42585526</a> <a href="https://news.ycombinator.com/item?id=43228041">#43228041</a> <a href="https://news.ycombinator.com/item?id=42576711">#42576711</a></li><li><strong>Authn/secrets UX (MFA bombing, hardware keys, OIDC)</strong> <a href="https://news.ycombinator.com/item?id=42478116">#42478116</a> <a href="https://news.ycombinator.com/item?id=42557976">#42557976</a> <a href="https://news.ycombinator.com/item?id=42600213">#42600213</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>React vs classic SSR / jQuery sprinkles</strong>: React has real a11y, performance, and complexity costs, but it is still the first framework that makes composable, type-safe, state/presentation-separated UI refactorable; SSR needs a gradual-interactivity story before it wins. <a href="https://news.ycombinator.com/item?id=42286956">#42286956</a> <a href="https://news.ycombinator.com/item?id=49951380">#49951380</a></li><li><strong>YAML/DSL test frameworks (Robot, Maestro)</strong>: YAML &#x27;declarative&#x27; step lists are crippled imperative languages; suites outgrow the DSL, IDEs lose, and testers copy-paste. <a href="https://news.ycombinator.com/item?id=43228041">#43228041</a></li><li><strong>Code review vs tests for catching bugs</strong>: Functional code review finds ~1 bug/day after tests and lint; many security bugs are unbounded negative properties tests cannot enumerate until known. <a href="https://news.ycombinator.com/item?id=42583766">#42583766</a> <a href="https://news.ycombinator.com/item?id=42585526">#42585526</a> <a href="https://news.ycombinator.com/item?id=42595598">#42595598</a></li><li><strong>In-application log shipping</strong>: Ship logs from sidecars/agents: N apps × M backends, shipper bugs taking down apps (log4j), lost crash logs, and third-party binaries you cannot rebuild. <a href="https://news.ycombinator.com/item?id=42608506">#42608506</a></li><li><strong>Shared long-lived secrets / checked-in .env automation</strong>: If you automate secret distribution, go further to short-lived personal tokens (OIDC in cloud); shared secrets are dangerous. <a href="https://news.ycombinator.com/item?id=42600213">#42600213</a></li><li><strong>YubiKeys as long-term primary key store</strong>: Phone TPM + Face ID already beats a Lightning dongle; desktop SoC keystores plus a presence proof will obsolete YubiKeys except wrapped offline transfer and pluggable sync. <a href="https://news.ycombinator.com/item?id=42557976">#42557976</a></li></ul>
+  </main>
+</body>
+</html>

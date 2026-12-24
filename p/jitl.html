@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jitl — HN X-Ray</title>
+  <meta name="description" content="Firsthand Notion-scale local-first/SQLite/CRDT architecture plus serious JS incremental-compute and camera-firmware reverse-engineering notes.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/jitl.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/jitl.html", "name": "jitl — HN X-Ray", "description": "Firsthand Notion-scale local-first/SQLite/CRDT architecture plus serious JS incremental-compute and camera-firmware reverse-engineering notes.", "mainEntity": {"@type": "Person", "name": "jitl", "url": "https://news.ycombinator.com/user?id=jitl", "description": "Firsthand Notion-scale local-first/SQLite/CRDT architecture plus serious JS incremental-compute and camera-firmware reverse-engineering notes.", "knowsAbout": ["systems", "databases", "programming-languages", "web-frontend", "hardware-embedded"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>jitl</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=jitl">Hacker News profile</a>
+      · <a href="../#u=jitl">Open in the directory</a>
+    </p>
+    <p>Staff-level product-systems engineer who ships local-first data planes at unicorn scale and reverse-engineers cameras on weekends</p>
+    <p>systems, databases, programming-languages, web-frontend, hardware-embedded</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand Notion-scale local-first/SQLite/CRDT architecture plus serious JS incremental-compute and camera-firmware reverse-engineering notes.</p>
+    <h2>Topics</h2><ul><li><strong>Notion-scale collaborative document/database architecture (schema-on-read, caching, CRDT/LWW, local SQLite)</strong> <a href="https://news.ycombinator.com/item?id=41374248">#41374248</a> <a href="https://news.ycombinator.com/item?id=42184217">#42184217</a> <a href="https://news.ycombinator.com/item?id=42189493">#42189493</a> <a href="https://news.ycombinator.com/item?id=43205406">#43205406</a></li><li><strong>SQLite performance, embedding, and client-side storage (inserts, CTEs, OPFS, Android, bindings)</strong> <a href="https://news.ycombinator.com/item?id=42231664">#42231664</a> <a href="https://news.ycombinator.com/item?id=42546818">#42546818</a> <a href="https://news.ycombinator.com/item?id=42587012">#42587012</a> <a href="https://news.ycombinator.com/item?id=43207621">#43207621</a></li><li><strong>TypeScript/JavaScript systems, WASM/Emscripten, and JS runtime interop</strong> <a href="https://news.ycombinator.com/item?id=39811289">#39811289</a> <a href="https://news.ycombinator.com/item?id=42813189">#42813189</a> <a href="https://news.ycombinator.com/item?id=47182220">#47182220</a> <a href="https://news.ycombinator.com/item?id=49163684">#49163684</a></li><li><strong>Incremental computation / reactive signals graphs</strong> <a href="https://news.ycombinator.com/item?id=42884972">#42884972</a> <a href="https://news.ycombinator.com/item?id=48988485">#48988485</a> <a href="https://news.ycombinator.com/item?id=48991344">#48991344</a> <a href="https://news.ycombinator.com/item?id=49001601">#49001601</a></li><li><strong>Fujifilm camera firmware reverse engineering and embedded UI</strong> <a href="https://news.ycombinator.com/item?id=50078523">#50078523</a> <a href="https://news.ycombinator.com/item?id=50433743">#50433743</a> <a href="https://news.ycombinator.com/item?id=50707105">#50707105</a> <a href="https://news.ycombinator.com/item?id=50712490">#50712490</a></li><li><strong>Postgres multi-tenant ops and Terraform/AWS org tooling</strong> <a href="https://news.ycombinator.com/item?id=42184217">#42184217</a> <a href="https://news.ycombinator.com/item?id=42948507">#42948507</a> <a href="https://news.ycombinator.com/item?id=43205406">#43205406</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Local-first client architecture</strong>: Reads should come from local SQLite; remote fallback should be the exception, not a race with cache. <a href="https://news.ycombinator.com/item?id=43205406">#43205406</a> <a href="https://news.ycombinator.com/item?id=43207621">#43207621</a></li><li><strong>IndexedDB as a document index</strong>: Avoid IndexedDB for fine-grained indexes; coarse-grain it or put SQLite (FTS5) in OPFS/IDB VFS instead. <a href="https://news.ycombinator.com/item?id=42546818">#42546818</a></li><li><strong>Tailwind CSS</strong>: Tailwind is stenography for inline styles and a paved road that beats researching generational CSS solutions. <a href="https://news.ycombinator.com/item?id=42801090">#42801090</a> <a href="https://news.ycombinator.com/item?id=42801150">#42801150</a> <a href="https://news.ycombinator.com/item?id=42804459">#42804459</a></li><li><strong>node:test as a test runner</strong>: Do not recommend node:test while supporting older Node LTS; feature lag is like Apple platform APIs. <a href="https://news.ycombinator.com/item?id=42247335">#42247335</a></li><li><strong>Linux distro language packages vs upstream LTS</strong>: Python/JS/Go/etc improve too fast; 2–3 year distro lag is worse than 6-month upstream risk if tests/CI exist. <a href="https://news.ycombinator.com/item?id=42900651">#42900651</a> <a href="https://news.ycombinator.com/item?id=50032492">#50032492</a></li><li><strong>VC-funded OSS (uv)</strong>: Quality and forkability matter more than funder identity; private capital funding free tools is welcome. <a href="https://news.ycombinator.com/item?id=47450706">#47450706</a> <a href="https://news.ycombinator.com/item?id=50032492">#50032492</a></li></ul>
+  </main>
+</body>
+</html>

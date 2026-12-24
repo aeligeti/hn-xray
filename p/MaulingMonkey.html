@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaulingMonkey — HN X-Ray</title>
+  <meta name="description" content="Firsthand console/gamedev systems practice and Rust-on-hostile-OS details (stdlib ports, Win32 sandboxing, pre-main races, ABI/build landmines).">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/MaulingMonkey.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/MaulingMonkey.html", "name": "MaulingMonkey — HN X-Ray", "description": "Firsthand console/gamedev systems practice and Rust-on-hostile-OS details (stdlib ports, Win32 sandboxing, pre-main races, ABI/build landmines).", "mainEntity": {"@type": "Person", "name": "MaulingMonkey", "url": "https://news.ycombinator.com/user?id=MaulingMonkey", "description": "Firsthand console/gamedev systems practice and Rust-on-hostile-OS details (stdlib ports, Win32 sandboxing, pre-main races, ABI/build landmines).", "knowsAbout": ["systems", "programming-languages", "security", "hardware-embedded", "open-source"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>MaulingMonkey</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=MaulingMonkey">Hacker News profile</a>
+      · <a href="../#u=MaulingMonkey">Open in the directory</a>
+    </p>
+    <p>Console/game-engine systems IC who ports Rust onto NDA platforms and encodes OS hazards in types</p>
+    <p>systems, programming-languages, security, hardware-embedded, open-source</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand console/gamedev systems practice and Rust-on-hostile-OS details (stdlib ports, Win32 sandboxing, pre-main races, ABI/build landmines).</p>
+    <h2>Topics</h2><ul><li><strong>Game engine / console shipping (memory, scripting, hot-reload, crash pipelines)</strong> <a href="https://news.ycombinator.com/item?id=47291750">#47291750</a> <a href="https://news.ycombinator.com/item?id=47556795">#47556795</a> <a href="https://news.ycombinator.com/item?id=48606337">#48606337</a> <a href="https://news.ycombinator.com/item?id=49227985">#49227985</a></li><li><strong>Rust systems: FFI, allocators, no_std, stdlib ports, unsafe, debugger visualizers</strong> <a href="https://news.ycombinator.com/item?id=43058654">#43058654</a> <a href="https://news.ycombinator.com/item?id=42825794">#42825794</a> <a href="https://news.ycombinator.com/item?id=48940144">#48940144</a> <a href="https://news.ycombinator.com/item?id=49052152">#49052152</a></li><li><strong>Windows process/sandbox APIs and Win32 interop</strong> <a href="https://news.ycombinator.com/item?id=43602960">#43602960</a> <a href="https://news.ycombinator.com/item?id=43058654">#43058654</a> <a href="https://news.ycombinator.com/item?id=47102057">#47102057</a> <a href="https://news.ycombinator.com/item?id=47295689">#47295689</a></li><li><strong>C/C++ ABI, MSVC/LLVM/GCC build realities, void*/byte-level APIs</strong> <a href="https://news.ycombinator.com/item?id=42984187">#42984187</a> <a href="https://news.ycombinator.com/item?id=48461714">#48461714</a> <a href="https://news.ycombinator.com/item?id=48469580">#48469580</a> <a href="https://news.ycombinator.com/item?id=48492905">#48492905</a></li><li><strong>Large binary monorepos and gamedev VCS (Perforce vs git history)</strong> <a href="https://news.ycombinator.com/item?id=47556795">#47556795</a> <a href="https://news.ycombinator.com/item?id=42984187">#42984187</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Rust `unsafe` as language feature</strong>: Treats `unsafe` as an appreciated, sometimes necessary escape hatch for FFI/syscalls/1:1 ports, but wants it welded shut in most crates via `#![forbid(unsafe_code)]` and cargo geiger. <a href="https://news.ycombinator.com/item?id=48940144">#48940144</a> <a href="https://news.ycombinator.com/item?id=49042111">#49042111</a></li><li><strong>Fil-C as fundamentally safer than Rust</strong>: Argues Fil-C&#x27;s safety claim collapses if it cannot express mmap/syscall wrappers he needs off-Linux; cites a by-design Fil-C miss that underperforms existing sanitizers. <a href="https://news.ycombinator.com/item?id=49042111">#49042111</a> <a href="https://news.ycombinator.com/item?id=49052152">#49052152</a></li><li><strong>std::byte vs unsigned char / void*</strong>: std::byte is a header-taxed, C++17, MSVC-debug-CALL bitset with middling-to-negative value; void* already signals danger, and lipstick-on-a-pig newtypes do not fix plumbing mistakes. <a href="https://news.ycombinator.com/item?id=48461714">#48461714</a> <a href="https://news.ycombinator.com/item?id=48469580">#48469580</a> <a href="https://news.ycombinator.com/item?id=48492905">#48492905</a></li><li><strong>Default SQL isolation (Read Committed / Repeatable Read)</strong>: Lost respect for database vendors after learning PostgreSQL/Oracle/MySQL defaults are non-serializable; had treated ACID as the grown-up alternative to snapshot-and-fuzz file formats. <a href="https://news.ycombinator.com/item?id=48440973">#48440973</a></li><li><strong>Single-header libraries</strong>: Overkill to author, still useful to consume because they spare him debugging coworkers&#x27; 3rd-party integrations into a fragile house build. <a href="https://news.ycombinator.com/item?id=42984187">#42984187</a></li><li><strong>Feature flags in native/game code</strong>: Great for unblocking a branch during a crash hunt; terrible because a locally disabled subsystem destroys QA repros. Mute audio with volume=0, do not disable the subsystem. <a href="https://news.ycombinator.com/item?id=49227985">#49227985</a></li></ul>
+  </main>
+</body>
+</html>

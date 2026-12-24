@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aeligeti.github.io/hn-xray/sitemap.xml

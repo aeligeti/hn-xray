@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bradfitz — HN X-Ray</title>
+  <meta name="description" content="Authoritative, low-noise Tailscale/Go/networking ground truth and decades-deep systems war stories when he actually comments.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/bradfitz.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/bradfitz.html", "name": "bradfitz — HN X-Ray", "description": "Authoritative, low-noise Tailscale/Go/networking ground truth and decades-deep systems war stories when he actually comments.", "mainEntity": {"@type": "Person", "name": "bradfitz", "url": "https://news.ycombinator.com/user?id=bradfitz", "description": "Authoritative, low-noise Tailscale/Go/networking ground truth and decades-deep systems war stories when he actually comments.", "knowsAbout": ["networking", "systems", "programming-languages", "open-source", "backend-distributed"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>bradfitz</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=bradfitz">Hacker News profile</a>
+      · <a href="../#u=bradfitz">Open in the directory</a>
+    </p>
+    <p>Veteran systems/networking IC; Go and Tailscale insider</p>
+    <p>networking, systems, programming-languages, open-source, backend-distributed</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Authoritative, low-noise Tailscale/Go/networking ground truth and decades-deep systems war stories when he actually comments.</p>
+    <h2>Topics</h2><ul><li><strong>Tailscale, WireGuard userspace, NAT traversal, DERP relays</strong> <a href="https://news.ycombinator.com/item?id=43274439">#43274439</a> <a href="https://news.ycombinator.com/item?id=43559657">#43559657</a> <a href="https://news.ycombinator.com/item?id=43560055">#43560055</a> <a href="https://news.ycombinator.com/item?id=49453634">#49453634</a></li><li><strong>Go language, runtime ports, and net/http (incl. HTTP/2)</strong> <a href="https://news.ycombinator.com/item?id=43561030">#43561030</a> <a href="https://news.ycombinator.com/item?id=49140558">#49140558</a> <a href="https://news.ycombinator.com/item?id=49140560">#49140560</a> <a href="https://news.ycombinator.com/item?id=49453905">#49453905</a></li><li><strong>Systems/networking history (epoll, connection models, production C/Go)</strong> <a href="https://news.ycombinator.com/item?id=48875651">#48875651</a> <a href="https://news.ycombinator.com/item?id=48877280">#48877280</a> <a href="https://news.ycombinator.com/item?id=48878029">#48878029</a> <a href="https://news.ycombinator.com/item?id=43508912">#43508912</a></li><li><strong>SQLite in production Go servers</strong> <a href="https://news.ycombinator.com/item?id=43508912">#43508912</a> <a href="https://news.ycombinator.com/item?id=48782221">#48782221</a></li><li><strong>Plan 9 / 9legacy / 9front porting of Go and Tailscale</strong> <a href="https://news.ycombinator.com/item?id=43558467">#43558467</a> <a href="https://news.ycombinator.com/item?id=43558657">#43558657</a> <a href="https://news.ycombinator.com/item?id=43559207">#43559207</a> <a href="https://news.ycombinator.com/item?id=43561030">#43561030</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Postgres process-per-connection / PgBouncer</strong>: PgBouncer existing is a failure of Postgres; pooling belongs in the database rather than a sidecar, and a forking-per-connection model remains too heavy decades later. <a href="https://news.ycombinator.com/item?id=48875651">#48875651</a> <a href="https://news.ycombinator.com/item?id=48877280">#48877280</a> <a href="https://news.ycombinator.com/item?id=48878029">#48878029</a></li><li><strong>Self-hosted DERP / Tailcat lock-in</strong>: DERP is already open source; Tailcat has no account, payment, or vendor lock-in if you run your own relay—the hosted derpmap is optional. <a href="https://news.ycombinator.com/item?id=49453634">#49453634</a> <a href="https://news.ycombinator.com/item?id=49453657">#49453657</a> <a href="https://news.ycombinator.com/item?id=49455652">#49455652</a></li><li><strong>Public internet DERP as a public good</strong>: Agrees with CEO Avery’s ~6.5-year position that Tailscale should run rate-limited public DERP; Tailcat uses a separate fleet without tailscale.com DNS/SNI. <a href="https://news.ycombinator.com/item?id=49455652">#49455652</a></li><li><strong>Go generics opposition narrative</strong>: Rejects the story that the Go team opposed generics; Ian Taylor proposed and rejected ~half a dozen of his own designs until a language+implementation plan landed, with the same core people throughout. <a href="https://news.ycombinator.com/item?id=49140558">#49140558</a> <a href="https://news.ycombinator.com/item?id=49140560">#49140560</a></li><li><strong>HA bouncing compute on a tailnet (vs Tailscale SSH first)</strong>: Still wants launchable compute that can bounce among reachable nodes with durable synced state, but they shipped Tailscale SSH first because App Engine-like state/HA is a known time sink. <a href="https://news.ycombinator.com/item?id=43274439">#43274439</a></li><li><strong>SQLite enterprise support</strong>: Buying an SQLite enterprise support contract to debug a Tailscale production issue was worth every penny and should be blogged. <a href="https://news.ycombinator.com/item?id=48782221">#48782221</a></li></ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ot — HN X-Ray</title>
+  <meta name="description" content="Firsthand hyperscale allocator/concurrency corrections and empirically rerun compression/CPU benchmarks, not volume commentary.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/ot.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/ot.html", "name": "ot — HN X-Ray", "description": "Firsthand hyperscale allocator/concurrency corrections and empirically rerun compression/CPU benchmarks, not volume commentary.", "mainEntity": {"@type": "Person", "name": "ot", "url": "https://news.ycombinator.com/user?id=ot", "description": "Firsthand hyperscale allocator/concurrency corrections and empirically rerun compression/CPU benchmarks, not volume commentary.", "knowsAbout": ["systems", "compilers", "backend-distributed", "programming-languages", "science-math"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>ot</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=ot">Hacker News profile</a>
+      · <a href="../#u=ot">Open in the directory</a>
+    </p>
+    <p>Hyperscale systems performance specialist who prosecutes bad benchmarks</p>
+    <p>systems, compilers, backend-distributed, programming-languages, science-math</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand hyperscale allocator/concurrency corrections and empirically rerun compression/CPU benchmarks, not volume commentary.</p>
+    <h2>Topics</h2><ul><li><strong>jemalloc / OS memory interface (decay, MADV_FREE, muzzy pages, zeroing)</strong> <a href="https://news.ycombinator.com/item?id=47409412">#47409412</a> <a href="https://news.ycombinator.com/item?id=47409434">#47409434</a></li><li><strong>Systems performance, profiling, and microarchitectural cost models</strong> <a href="https://news.ycombinator.com/item?id=42042659">#42042659</a> <a href="https://news.ycombinator.com/item?id=9895531">#9895531</a> <a href="https://news.ycombinator.com/item?id=43696661">#43696661</a></li><li><strong>Concurrency primitives (RW mutexes, RCU, hazard pointers, folly)</strong> <a href="https://news.ycombinator.com/item?id=47150745">#47150745</a> <a href="https://news.ycombinator.com/item?id=48819432">#48819432</a></li><li><strong>Lossless compression and window/BWT vs LZ tradeoffs</strong> <a href="https://news.ycombinator.com/item?id=49598996">#49598996</a> <a href="https://news.ycombinator.com/item?id=49599222">#49599222</a></li><li><strong>Bit-level algorithms and CPU ISA (popcount, BMI2 PDEP, hashes)</strong> <a href="https://news.ycombinator.com/item?id=42199186">#42199186</a> <a href="https://news.ycombinator.com/item?id=43058067">#43058067</a></li><li><strong>Algorithms / complexity and information-theoretic accounting</strong> <a href="https://news.ycombinator.com/item?id=49649049">#49649049</a> <a href="https://news.ycombinator.com/item?id=48357847">#48357847</a> <a href="https://news.ycombinator.com/item?id=9895531">#9895531</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Hyperscale performance work (sub-1% wins)</strong>: A 0.5% improvement is enough to staff a dedicated team at hyperscaler scale, and you optimize both the application and the allocator rather than choosing one. <a href="https://news.ycombinator.com/item?id=47409434">#47409434</a></li><li><strong>RW-lock articles that generalize from one implementation</strong>: Broad &#x27;read locks are bad&#x27; conclusions do not travel: per-core reader state (e.g. folly::SharedMutex) can scale readers linearly; RCU/hazard pointers are better still but are not drop-in mutex replacements. <a href="https://news.ycombinator.com/item?id=47150745">#47150745</a></li><li><strong>bzip3 vs zstd published benchmarks</strong>: The comparison is cherry-picked: 512MB bzip3 blocks vs default ~8MB zstd window on a highly repetitive corpus; matching zstd --long=29 reverses the result. <a href="https://news.ycombinator.com/item?id=49598996">#49598996</a> <a href="https://news.ycombinator.com/item?id=49599222">#49599222</a></li><li><strong>FNV-1a as a modern general-purpose hash</strong>: Calling FNV-1a a good all-rounder with decent collision resistance is a red flag that the source is a decade stale. <a href="https://news.ycombinator.com/item?id=43058067">#43058067</a></li><li><strong>Frame pointers as a profiling ABI</strong>: Agrees they are a temporary ecosystem compromise until out-of-band unwind info lands, but disputes 5%-of-cycles prologue costs, 8-byte size estimates, information-loss claims in leaves, and open questions on shadow-stack depth and lookup-table RAM. <a href="https://news.ycombinator.com/item?id=42042659">#42042659</a></li><li><strong>How to report entropy / information quantities</strong>: Information quantities are more meaningful in bits than as &#x27;you get 2^61.44 of 2^64 integers&#x27; (a 4% entropy loss). <a href="https://news.ycombinator.com/item?id=48357847">#48357847</a></li></ul>
+  </main>
+</body>
+</html>

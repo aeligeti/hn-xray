@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChrisSD — HN X-Ray</title>
+  <meta name="description" content="Firsthand Rust-std and Windows ABI corrections: process-boundary safety, Win32 vs CRT, RNG/env footguns, and edition-aware library evolution.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/ChrisSD.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/ChrisSD.html", "name": "ChrisSD — HN X-Ray", "description": "Firsthand Rust-std and Windows ABI corrections: process-boundary safety, Win32 vs CRT, RNG/env footguns, and edition-aware library evolution.", "mainEntity": {"@type": "Person", "name": "ChrisSD", "url": "https://news.ycombinator.com/user?id=ChrisSD", "description": "Firsthand Rust-std and Windows ABI corrections: process-boundary safety, Win32 vs CRT, RNG/env footguns, and edition-aware library evolution.", "knowsAbout": ["systems", "programming-languages", "open-source", "security"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>ChrisSD</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=ChrisSD">Hacker News profile</a>
+      · <a href="../#u=ChrisSD">Open in the directory</a>
+    </p>
+    <p>Rust-std/Windows systems specialist</p>
+    <p>systems, programming-languages, open-source, security</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand Rust-std and Windows ABI corrections: process-boundary safety, Win32 vs CRT, RNG/env footguns, and edition-aware library evolution.</p>
+    <h2>Topics</h2><ul><li><strong>Rust standard library (Windows, env, editions, crate uplift)</strong> <a href="https://news.ycombinator.com/item?id=42673466">#42673466</a> <a href="https://news.ycombinator.com/item?id=42796919">#42796919</a> <a href="https://news.ycombinator.com/item?id=47302910">#47302910</a> <a href="https://news.ycombinator.com/item?id=47948195">#47948195</a></li><li><strong>Win32/NT APIs, UCRT vs vcruntime, and Windows RNG</strong> <a href="https://news.ycombinator.com/item?id=42663409">#42663409</a> <a href="https://news.ycombinator.com/item?id=47335246">#47335246</a> <a href="https://news.ycombinator.com/item?id=47952998">#47952998</a> <a href="https://news.ycombinator.com/item?id=48044114">#48044114</a></li><li><strong>FFI, ABI, and process-boundary safety</strong> <a href="https://news.ycombinator.com/item?id=42660964">#42660964</a> <a href="https://news.ycombinator.com/item?id=42673466">#42673466</a> <a href="https://news.ycombinator.com/item?id=42797032">#42797032</a> <a href="https://news.ycombinator.com/item?id=46909571">#46909571</a></li><li><strong>Low-level concurrency primitives vs channel abstractions</strong> <a href="https://news.ycombinator.com/item?id=43672192">#43672192</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Rust env::set_var / remove_var safety</strong>: Making set_var/remove_var require unsafe in edition 2024 is correct; originally marking them safe was a mistake shared with higher-level languages. <a href="https://news.ycombinator.com/item?id=42796919">#42796919</a></li><li><strong>Language-level locks for getenv/environ</strong>: Rust locks only help if every participant uses Rust&#x27;s APIs; C libraries and other runtimes will not share those locks, so coordination has to live in libc. <a href="https://news.ycombinator.com/item?id=42797032">#42797032</a></li><li><strong>ANSI-escape attacks attributed to Rust</strong>: Rust&#x27;s std basically never uses ANSI APIs; claimed attacks are either not demonstrated against Rust or live on the other side of a process boundary. <a href="https://news.ycombinator.com/item?id=42660964">#42660964</a></li><li><strong>GDPR cookie banners</strong>: GDPR did not mandate ubiquitous cookie banners; those are malicious compliance meant to undermine the regulation in public opinion. <a href="https://news.ycombinator.com/item?id=49488456">#49488456</a></li><li><strong>Servo as a general-purpose browser</strong>: Servo is progressing after years of neglect and is increasingly compatible, but is not yet ready for general-purpose browsing versus restricted app webviews. <a href="https://news.ycombinator.com/item?id=49128676">#49128676</a> <a href="https://news.ycombinator.com/item?id=49129145">#49129145</a></li><li><strong>C as a model of modern computers</strong>: C minimally reflects PDP-11 assembly rather than how modern machines work; cross-language calling is an underspecified protocol, not a language property. <a href="https://news.ycombinator.com/item?id=46909260">#46909260</a> <a href="https://news.ycombinator.com/item?id=46909571">#46909571</a></li></ul>
+  </main>
+</body>
+</html>

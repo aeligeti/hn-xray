@@ -951,10 +951,16 @@
       applyPractitionerFilters();
       loadPractitionerConvergence();
 
-      const m = location.hash.match(/^#thread=(\d+)/);
-      if (m) {
+      const threadMatch = location.hash.match(/^#thread=(\d+)/);
+      const userMatch = location.hash.match(/^#u=([^&]+)/);
+      if (threadMatch) {
         loadHnFeed();
-        openThreadXRay(Number(m[1]));
+        openThreadXRay(Number(threadMatch[1]));
+      } else if (userMatch) {
+        const username = decodeURIComponent(userMatch[1]);
+        switchTab('practitioners');
+        loadHnFeed();
+        if (PROFILE_MAP.has(username)) openDossier(username);
       } else {
         loadHnFeed();
       }

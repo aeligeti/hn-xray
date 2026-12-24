@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bcherny — HN X-Ray</title>
+  <meta name="description" content="Firsthand Claude Code internals, coding-agent product tradeoffs, and how Anthropic actually debugs harness/model regressions in public.">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/bcherny.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/bcherny.html", "name": "bcherny — HN X-Ray", "description": "Firsthand Claude Code internals, coding-agent product tradeoffs, and how Anthropic actually debugs harness/model regressions in public.", "mainEntity": {"@type": "Person", "name": "bcherny", "url": "https://news.ycombinator.com/user?id=bcherny", "description": "Firsthand Claude Code internals, coding-agent product tradeoffs, and how Anthropic actually debugs harness/model regressions in public.", "knowsAbout": ["ai-ml", "startups-product", "open-source", "security", "programming-languages"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>bcherny</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=bcherny">Hacker News profile</a>
+      · <a href="../#u=bcherny">Open in the directory</a>
+    </p>
+    <p>Public IC for a frontier coding-agent product</p>
+    <p>ai-ml, startups-product, open-source, security, programming-languages</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>Firsthand Claude Code internals, coding-agent product tradeoffs, and how Anthropic actually debugs harness/model regressions in public.</p>
+    <h2>Topics</h2><ul><li><strong>Claude Code / coding-agent harness design</strong> <a href="https://news.ycombinator.com/item?id=43163488">#43163488</a> <a href="https://news.ycombinator.com/item?id=43164004">#43164004</a> <a href="https://news.ycombinator.com/item?id=46981968">#46981968</a> <a href="https://news.ycombinator.com/item?id=48312433">#48312433</a></li><li><strong>LLM product economics (prompt cache, context windows, rate limits)</strong> <a href="https://news.ycombinator.com/item?id=47740541">#47740541</a> <a href="https://news.ycombinator.com/item?id=47740742">#47740742</a> <a href="https://news.ycombinator.com/item?id=47880089">#47880089</a> <a href="https://news.ycombinator.com/item?id=47741058">#47741058</a></li><li><strong>AI-native software engineering workflows (Projects, coordinators, dynamic workflows)</strong> <a href="https://news.ycombinator.com/item?id=48312433">#48312433</a> <a href="https://news.ycombinator.com/item?id=48312341">#48312341</a> <a href="https://news.ycombinator.com/item?id=50492893">#50492893</a> <a href="https://news.ycombinator.com/item?id=50493211">#50493211</a></li><li><strong>Agent permissions, auto-mode, and sandboxing</strong> <a href="https://news.ycombinator.com/item?id=50408126">#50408126</a> <a href="https://news.ycombinator.com/item?id=50408237">#50408237</a> <a href="https://news.ycombinator.com/item?id=50408580">#50408580</a> <a href="https://news.ycombinator.com/item?id=50409145">#50409145</a></li><li><strong>Terminal/CLI UX under long agent trajectories</strong> <a href="https://news.ycombinator.com/item?id=46981968">#46981968</a> <a href="https://news.ycombinator.com/item?id=46982108">#46982108</a> <a href="https://news.ycombinator.com/item?id=46982177">#46982177</a> <a href="https://news.ycombinator.com/item?id=46982301">#46982301</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>RAG vs agentic search in coding agents</strong>: Claude Code does not use RAG; internal testing found agentic search outperformed RAG for Code workloads. <a href="https://news.ycombinator.com/item?id=43164253">#43164253</a></li><li><strong>Plan mode in coding agents</strong>: Plan mode was a Sunday-night prompt hack that never changed the toolset (to preserve prompt cache). It was useful, then stopped being useful as models started planning interactively; it is not going away as a command even if the default shortcut may be remapped. <a href="https://news.ycombinator.com/item?id=49850929">#49850929</a> <a href="https://news.ycombinator.com/item?id=49851117">#49851117</a></li><li><strong>Auto mode vs manual command allowlists</strong>: Auto mode is significantly safer than manual approval in practice because the real threat model is limited human attention, not missing allow/deny rules; permission lists are &#x27;old hat&#x27;. <a href="https://news.ycombinator.com/item?id=50408126">#50408126</a> <a href="https://news.ycombinator.com/item?id=50408237">#50408237</a> <a href="https://news.ycombinator.com/item?id=50408448">#50408448</a> <a href="https://news.ycombinator.com/item?id=50408580">#50408580</a></li><li><strong>LLM-written prose vs LLM-written code</strong>: Uses an LLM for code but writes prose by hand because writing helps him think; wonders whether long-form writing will follow code up the abstraction stack, and treats that as far from inevitable. <a href="https://news.ycombinator.com/item?id=49588034">#49588034</a> <a href="https://news.ycombinator.com/item?id=46982418">#46982418</a></li><li><strong>Charging for safety classifiers</strong>: The safety classifier is free; Anthropic does not charge for safety features as a principle. <a href="https://news.ycombinator.com/item?id=49239786">#49239786</a></li><li><strong>Electron for Claude desktop</strong>: Electron was chosen because some engineers had Electron background, to share look-and-feel across web and desktop, and because Claude is good at it; engineering is tradeoffs and it may change. <a href="https://news.ycombinator.com/item?id=47106368">#47106368</a></li></ul>
+  </main>
+</body>
+</html>

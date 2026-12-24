@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kevincox — HN X-Ray</title>
+  <meta name="description" content="First-principles takes on web/email/TLS security, Linux isolation, and Nix-era operator practice, with unusually concrete failure stories rather than vi...">
+  <link rel="canonical" href="https://aeligeti.github.io/hn-xray/p/kevincox.html">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://aeligeti.github.io/hn-xray/p/kevincox.html", "name": "kevincox — HN X-Ray", "description": "First-principles takes on web/email/TLS security, Linux isolation, and Nix-era operator practice, with unusually concrete failure stories rather than vi...", "mainEntity": {"@type": "Person", "name": "kevincox", "url": "https://news.ycombinator.com/user?id=kevincox", "description": "First-principles takes on web/email/TLS security, Linux isolation, and Nix-era operator practice, with unusually concrete failure stories rather than vi...", "knowsAbout": ["systems", "security", "devops-infra", "backend-distributed", "open-source"]}}</script>
+</head>
+<body>
+  <main class="container" style="max-width:760px;padding:32px 16px 64px">
+    <p><a href="../">HN X-Ray</a></p>
+    <h1>kevincox</h1>
+    <p>
+      <a href="https://news.ycombinator.com/user?id=kevincox">Hacker News profile</a>
+      · <a href="../#u=kevincox">Open in the directory</a>
+    </p>
+    <p>First-principles systems/web practitioner and Nix-using power operator</p>
+    <p>systems, security, devops-infra, backend-distributed, open-source</p>
+    <p>Automated summary of public comments. Read the linked comment before treating a line as fact.</p>
+    <h2>Best followed for</h2><p>First-principles takes on web/email/TLS security, Linux isolation, and Nix-era operator practice, with unusually concrete failure stories rather than vibe takes.</p>
+    <h2>Topics</h2><ul><li><strong>Web platform security (cookies, iframes/3DS, HTML sanitizers, TLS issuance)</strong> <a href="https://news.ycombinator.com/item?id=42209658">#42209658</a> <a href="https://news.ycombinator.com/item?id=42278810">#42278810</a> <a href="https://news.ycombinator.com/item?id=42280861">#42280861</a> <a href="https://news.ycombinator.com/item?id=43715326">#43715326</a></li><li><strong>Email authentication (SPF/DKIM/DMARC, forwarding, mailing lists)</strong> <a href="https://news.ycombinator.com/item?id=42288781">#42288781</a> <a href="https://news.ycombinator.com/item?id=42289147">#42289147</a> <a href="https://news.ycombinator.com/item?id=50424283">#50424283</a></li><li><strong>Linux isolation, Nix, containers vs VMs, Android custom ROMs</strong> <a href="https://news.ycombinator.com/item?id=43519204">#43519204</a> <a href="https://news.ycombinator.com/item?id=47248343">#47248343</a> <a href="https://news.ycombinator.com/item?id=48211168">#48211168</a> <a href="https://news.ycombinator.com/item?id=48587463">#48587463</a></li><li><strong>Database internals and consistency (Postgres MVCC, SQLite embedding, transaction anomalies)</strong> <a href="https://news.ycombinator.com/item?id=42184909">#42184909</a> <a href="https://news.ycombinator.com/item?id=43844280">#43844280</a> <a href="https://news.ycombinator.com/item?id=42137197">#42137197</a></li><li><strong>Language/runtime semantics and memory safety (Rust, Go, JS/React, TCO)</strong> <a href="https://news.ycombinator.com/item?id=43604450">#43604450</a> <a href="https://news.ycombinator.com/item?id=47428415">#47428415</a> <a href="https://news.ycombinator.com/item?id=48807189">#48807189</a> <a href="https://news.ycombinator.com/item?id=48834087">#48834087</a></li></ul>
+    <h2>Positions</h2><ul><li><strong>Firefox vs Chromium monopoly</strong>: Switching to Firefox preserves uBlock Origin, weakens Chrome&#x27;s ability to ship privacy-hostile APIs that sites then require. <a href="https://news.ycombinator.com/item?id=43206568">#43206568</a> <a href="https://news.ycombinator.com/item?id=43218315">#43218315</a> <a href="https://news.ycombinator.com/item?id=50070932">#50070932</a></li><li><strong>3-D Secure bank iframes</strong>: Password/OTP collection inside an unverifiable iframe trains users to type bank credentials into random sites and is phishable. <a href="https://news.ycombinator.com/item?id=42278810">#42278810</a> <a href="https://news.ycombinator.com/item?id=42278838">#42278838</a> <a href="https://news.ycombinator.com/item?id=42280861">#42280861</a></li><li><strong>Home-router IPv6 stateful firewalls</strong>: Default stateful firewall matches NAT expectations, but omitting it is defensible given public-WiFi threat models, weak LAN trust, and P2P benefits; it should at least be optional. <a href="https://news.ycombinator.com/item?id=42329658">#42329658</a></li><li><strong>Let&#x27;s Encrypt / short TLS lifetimes</strong>: Short lifetimes are fine; the painful variable is the gap between allowed renewal and expiry for individuals without 24/7 oncall. <a href="https://news.ycombinator.com/item?id=43715326">#43715326</a> <a href="https://news.ycombinator.com/item?id=50026465">#50026465</a></li><li><strong>Go zero-value / missing-map-key defaults</strong>: The 1/10 failure mode causes production outages that dwarf the convenience of implicit defaults. <a href="https://news.ycombinator.com/item?id=48807189">#48807189</a></li><li><strong>Rust memory-safety model</strong>: Making unsafe explicit and rare beats reviewing every line; Rc is a good default versus use-after-free. <a href="https://news.ycombinator.com/item?id=48834087">#48834087</a> <a href="https://news.ycombinator.com/item?id=48834135">#48834135</a></li></ul>
+  </main>
+</body>
+</html>
